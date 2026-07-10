@@ -1,0 +1,732 @@
+@font-face {
+    font-family: 'Averta Demo PE Cutted Demo'; 
+    src: url('assets/FontsFree-Net-AvertaDemoPECuttedDemo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Proxima Nova'; 
+    src: url('assets/FontsFree-Net-pr11.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Averta Demo PE Cutted Demo';
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fff;
+    width: 100%;
+   
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+    align-items: center;
+    padding: 0px 80px;
+  
+}
+
+nav ul{
+    display: flex;
+    gap: 45px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: #444;
+    font: 16px;
+    font-weight: 500;
+    transition: .3s;
+}
+
+nav ul li a:hover{
+    color:#2639ED
+}
+
+header h3 span{
+    font-weight: 700;
+    font-size: 27.15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    cursor: pointer;
+    font-family: 'Averta Demo PE Cutted Demo';
+   
+}
+
+header h3{
+    font-family: 'Proxima Nova';
+    font-weight: 400;
+    font-size: 27.15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    cursor: pointer;
+   
+}
+
+/* HERO SECTION START HERE */
+
+.hero-section{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+   
+
+}
+
+/* LEFT SIDE */
+
+.hero-content{
+    width: 45%;
+    position: relative; 
+    margin-left: 2.6%;
+    margin-top: 2%;
+   
+}
+
+.hero-content h1{
+    font-size: 3rem;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 30px;
+
+   
+}
+
+.hero-content p{
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-content button{
+    background: #3646ff;
+    color: white;
+    border: none;
+    padding: 16px 40px;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.hero-content button:hover{
+    background: #2433e6;
+
+}
+
+.dots{
+    position: absolute;
+    left: 0;
+    top: 160px;
+    opacity: 3;
+    width: 360px;
+    height: 280px;
+    z-index: -1;
+   
+}
+
+/* RIGHT SIDE */
+.hero-image{
+    width: 55%;
+    position: relative;
+}
+
+.hero-image img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-bottom-left-radius: 150px;
+   
+}
+
+.ellipse{
+    width: 140px;
+    height: 140px;
+    background:#dbe8ff;
+    border-radius: 50%;
+    position: absolute;
+    left: -55px;
+    z-index: -1;
+}
+
+.rectangle{
+    width: 140px;
+    height: 140px;
+    background: #fff3cc;
+    border-radius: 0 0 60px 0;
+    position: absolute;
+    bottom: -40px;
+    right: 80px;
+    z-index: -1;
+}
+
+
+
+
+/* LOGO SECTION START HERE */
+
+.logo-section{
+    display: flex;
+    justify-content: space-between;
+    height: 124px;
+    width: 100%;
+    margin-top: 30px;
+    
+
+} 
+
+.logo-text{
+    margin: 20px auto;
+    
+   
+}
+
+.logo-text h2{
+    font-size: 40px;
+    
+
+}
+
+.logo-img{
+    margin: 30px auto;
+    justify-content: space-between;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    width: 55%;
+
+}
+
+
+
+/* SERVICE SECTION START HERE */
+
+.service{
+    display: flex;
+    margin-top: 100px;
+    width: 95%;
+    height: 867px;
+    margin-left: 5%;
+    z-index: 1;
+    overflow: hidden;
+      
+}
+
+.service-desc{
+    margin-left: 2.6%;  
+}
+
+.service-desc div{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 392.5px;
+    gap: 30px;
+    width: 100%;    
+}
+
+.service-desc div h2{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.service-desc div p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #565656;
+}
+
+.service-desc img:first-of-type{
+    position: relative;
+    width: 165px;
+    right: 31px;
+    top: 165px;
+    z-index: -1;
+}
+
+.service-desc img:last-of-type{
+    position: relative;
+    z-index: -1;
+    width: 405px;
+    top: 325px;
+}
+
+.rect2{
+    height: 619px;
+    position: relative;
+    top: 150px;
+    right: 140px;
+    z-index: -1;
+}
+
+.elli{
+    position: relative;
+    width: 120px;
+    top: 105px;
+    left: 620px;
+    z-index: -2;
+}
+
+.service-img div{
+    display: flex;
+    flex-direction: column;
+    border: 2px #F2F2F2 solid;
+    align-items: center;
+    box-shadow: 0px 10px 50px 0px #0000000D;
+    width: 308px;
+    height: 370px;
+    border-radius: 40px;
+    text-align: center;
+    position: relative;
+    background-color: white;
+}
+
+.service-img div img{
+    width: 74px;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 35px;
+}
+
+.service-img div h3{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-top: 50px;
+}
+
+.service-img div p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 140%;
+    letter-spacing: 0%;
+    color: #757575;
+    margin-top: 30px;
+}
+
+.service-img div:nth-of-type(1){
+    bottom: 650px;
+    left: 50px;
+}
+
+.service-img div:nth-of-type(1) img{
+    background-color: #F1F7FF; 
+}
+
+.service-img div:nth-of-type(1) h3{
+    width: 180px;
+}
+
+.service-img div:nth-of-type(1) p{
+    width: 260px;
+}
+
+.service-img div:nth-of-type(2){
+    bottom: 1100px;
+    left: 395px;
+}
+
+.service-img div:nth-of-type(2) img{
+    background-color: #FFF7E3; 
+}
+
+.service-img div:nth-of-type(2) h3{
+    width: 210px;
+}
+
+.service-img div:nth-of-type(2) p{
+    width: 260px;
+}
+
+.service-img div:nth-of-type(3){
+    bottom: 1002px;
+    left: 50px;
+}
+
+.service-img div:nth-of-type(3) img{
+    background-color: #FFF2F8; 
+}
+
+.service-img div:nth-of-type(4){
+    bottom: 1445px;
+    left: 395px;
+}
+
+.service-img div:nth-of-type(4) h3{
+    width: 210px;
+}
+
+.service-img div:nth-of-type(4) p{
+    width: 260px;
+}
+
+.service-img div:nth-of-type(4) img{
+    background-color: #DEFFEE; 
+}
+
+
+
+/* HISTORY SECTION START HERE */
+
+.history{
+    display: flex;
+    justify-content: space-between;
+    width: 85%;
+    height: 436px;
+    margin: 200px auto 42px; 
+}
+
+.history-img img:first-of-type{
+    width: 550px;
+    position: relative;
+    bottom: 25px;
+    right: 34px;
+}
+
+.history-img img:last-of-type{
+    width: 129px;
+    position: relative;
+    bottom: 140px;
+    left: 380px;
+    z-index: -1;
+}
+
+.history-desc{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 15px;
+}
+
+.history-desc div h3{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.history-desc div{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 100px;
+}
+
+.history-desc div p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #565656;
+}
+
+.history-desc img{
+    width: 178px;
+    position: relative;
+    bottom: 250px;
+    z-index: -1;
+    right: 200px;
+}
+
+/* CAROUSEL SECTION START HERE */
+
+
+
+.carousel-section{
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    
+   
+    
+}
+.carousel-heading{
+    margin: auto;
+    text-align: center;
+    font-weight: 500;
+   
+   
+}
+
+#DOT{
+    position: absolute;
+    left: 310px;
+    z-index: -1;
+    width: 196px;
+    height: 154px;
+    top: 115px;
+    
+}
+
+#IMG{
+    position: absolute;
+    top: 120px;
+}
+
+#ELLIP{ 
+   position: absolute;
+   width: 120px;
+  height: 120px;
+  top: 390px;
+  left: 25px;
+  border: 8.8px;
+  z-index: -1;
+}
+
+
+.middle{
+    position: absolute;
+    top: 300px;
+    right: 390px;
+
+   
+
+}
+
+
+
+#images{
+    position: absolute;
+    top: 180px;
+    right: 34px;
+
+}
+
+#bgIMG{
+    position: absolute;
+    top: 290px;
+    right: 180px;
+    z-index: -1;
+
+}
+
+
+
+
+
+
+/* FEEDBACK SECTION START HERE */
+
+.feedback-section{
+    display: flex;
+    position: relative;
+    width: 85%;
+    height: 436px;
+    margin: 200px auto 42px; 
+    height: 300px;   
+}
+
+.feedback-left{   
+    width: 100%;
+    background-color: #F4F9FF;
+    border-radius: 75px;
+    align-content: center;
+}
+
+.feedback-left img{
+    position: absolute;
+    left: -40px;
+    bottom: -40px;
+    z-index: -1;
+}
+
+.feedback-left div{
+    margin-left: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.feedback-left div h2{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 600;
+    font-size: 40px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.feedback-left div p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #757575;
+}
+
+.feedback-right{
+    position: absolute;
+    right: 0;
+    height: 300px;
+    background-color: #2639ED;
+    border-radius: 75px 75px 75px 130px;
+    width: 40%;
+    align-content: center;
+}
+
+.feedback-right img{
+    position: absolute;
+    right: -35px;
+    top: -55px;
+    z-index: -1;
+}
+
+.feedback-right div{
+    position: relative;
+    width: 100%;
+}
+
+.feedback-right div input{
+    width: 100%;
+    height: 60px;
+    border-radius: 60px;
+    border: none;
+    font-size: 14px;
+    padding-left: 30px;
+    position: relative;
+    right: 80px;
+}
+
+.feedback-right button{
+    position: absolute;
+    right: 90px;
+    top: 7px;
+    width: 160px;
+    height: 45px;
+    border: none;
+    opacity: 1;
+    border-radius: 60px;
+    background-color: #2639ED;
+    color: white;
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* FOOTER SECTION START HERE */
+
+footer{
+    width: 85%;
+    margin: 200px auto 42px; 
+    height: 348px;
+}
+
+.contact-us {
+    display: flex;
+    margin-top: 60px;
+    margin-bottom: 30px;
+}
+
+.ctu{
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;  
+}
+
+.cta{
+    width: 65%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.cta div{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.copyright{
+    display: block;
+}
+
+.ctu h3 span{
+    font-family: 'Proxima Nova';
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 27.15px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.ctu h3 {
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 27.15px;
+    line-height: 100%;
+    letter-spacing: 0%;;
+}
+
+.ctu p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0%;
+}
+
+.ctu div{
+    display: flex;
+    gap: 15px;
+}
+
+.cta div h3{
+    margin-bottom: 20px;
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.cta div p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 200%;
+    letter-spacing: 0%;
+}
+
+.right{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.right p{
+    font-family: 'Averta Demo PE Cutted Demo';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #A4A4A4;
+}
+
